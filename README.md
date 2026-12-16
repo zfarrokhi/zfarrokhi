@@ -4,7 +4,7 @@
 
 I’m a mechanical engineer with **20 years of experience**, including **10 years in engineering and project management teams**. My work spans oil and gas, refining, petrochemicals, offshore facilities, power, and industrial equipment. I’ve worked on both sides of the equipment specification: coordinating what the EPC project needs and, on the manufacturer’s side, working out what can be offered, verified, and delivered.
 
-[LinkedIn](https://www.linkedin.com/in/zahra-farrokhi-24148955/) · [Selected projects](#selected-engineering-projects) · [BatuQ](#batuq--industrial-ai-for-valve-quotations) · [Technical writing](#technical-writing-and-speaking)
+[LinkedIn](https://www.linkedin.com/in/zahra-farrokhi-24148955/) · [Selected projects](#selected-engineering-projects) · [BatuQ](#batuq) · [Writing](#technical-writing-and-speaking) · [Training](#selected-professional-training)
 
 ---
 
@@ -23,7 +23,9 @@ I’m a mechanical engineer with **20 years of experience**, including **10 year
 
 At **Batu Valve Türkiye**, my project work has included reviewing ball-valve RFQs, specifications and datasheets; coordinating clarifications for quotations; and working with customers, engineering, manufacturing, procurement, and suppliers. That perspective matters on EPC projects: the wording of a requirement affects which options can be offered and what evidence the project will receive.
 
-## BatuQ · Industrial AI for valve quotations
+## BatuQ
+
+**Industrial AI for valve quotations**
 
 BatuQ is an **AI-assisted prototype** for turning valve requests for quotation into structured specifications and draft quotations that an engineer can review. I defined the engineering requirements and acceptance criteria, directed AI-assisted implementation, and designed test cases for the decisions that matter most.
 
@@ -40,16 +42,32 @@ For example, if two sources specify different pressure classes for the same line
 
 - **EPC delivery:** Multidisciplinary coordination, design and model reviews, vendor interfaces, client approvals, change control, and schedule and cost impact.
 - **Mechanical and piping:** Static equipment, equipment packages, piping specifications, industrial ball valves, and technical bid evaluation.
-- **Engineering tools:** AVEVA PDMS, including catalogue and specification work; Navisworks; review of CAESAR II and PIPENET analyses; MATLAB modelling and GUI development.
 - **Industrial AI:** Document extraction, source traceability, rules-based engineering checks, test design, and human review before consequential decisions.
+
+## Engineering software
+
+| Area | Tools and application |
+| :-- | :-- |
+| **Plant design and 3D coordination** | **AVEVA PDMS**: catalogue and specification development (Paragon and Specon), model maintenance, piping layouts, and isometrics. **Navisworks** and **BoCad** for model review and offshore coordination. |
+| **Mechanical calculations and review** | **CAESAR II** and **PIPENET** for piping stress and hydraulic work and review; **PVElite** for static equipment work. |
+| **Engineering computation and prototyping** | **MATLAB** for computational modelling and GUI development; **Python, SQL, Git/GitHub** and LLM-assisted document extraction for prototype workflows. |
+| **Project planning and analysis** | **Microsoft Project** and **Excel** for scheduling, progress tracking, and technical or commercial analysis. |
 
 ## Technical writing and speaking
 
 - **Valve World:** [Engineering the cold: Advances in cryogenic ball valve technology and reliability](https://valve-world.net/engineering-the-cold-advances-in-cryogenic-ball-valve-technology-and-reliability/), co-authored with Atilla Güven.
-- **World Pipelines:** *A Compact Alternative to Traditional Pigging Systems*, January 2026.
+- **World Pipelines:** [How compact ball-valve architecture changes layout, access, and maintenance](https://www.worldpipelines.com/special-reports/22102026/how-compact-ball-valve-architecture-changes-layout-access-and-maintenance-/), October 2026.
+- **World Pipelines:** *A compact alternative to traditional pigging systems*, [January 2026 issue](https://www.worldpipelines.com/magazine/world-pipelines/january-2026/).
+- **Valve World:** [Modernising pigging systems: A new era of maintenance with wafer pig ball valves](https://valve-world.net/modernising-pigging-systems-a-new-era-of-maintenance-with-wafer-pig-ball-valves/), co-authored with Atilla Güven.
 - **Valve World Expo & Conference, Düsseldorf:** Presented *Next-gen pipeline maintenance: The move to pig ball valve technology* in 2024.
 
 [Chemical Processing author profile](https://www.chemicalprocessing.com/home/contact/55418093/zahra-farrokhi)
+
+## Selected professional training
+
+- **Project delivery:** Project management based on the PMBOK Standard, PRINCE2 Foundation course, and a practical workshop on claims and delay analysis (Aryana Business School / Aryana PM Institute). Risk management and negotiation training (ODCC).
+- **Mechanical and process engineering:** ASME B31.3 process piping, piping stress analysis with CAESAR II, PFD/P&ID design and HAZOP study, pump selection, and pressure-vessel design with PVElite and ASME Section VIII Division 1 (Novin Parsian).
+- **Fabrication and inspection:** WPS/PQR training covering ASME Section IX and AWS D1.1, and painting and coating inspection (Aria Azmoon Sanat).
 
 ## Education
 
