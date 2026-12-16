@@ -114,7 +114,7 @@ The workflow combines AI-assisted reading of RFQ documents and images with deter
 | 2012 | Quantum · academic publication | *Results of Finite Element Analysis of High Speed Forming Processes Using LS-DYNA*, with M. Jafarian |
 | 2011 | Quantum · academic publication | *Micro robots in the internal inspection of pipes*, with M. Jafarian |
 
-[Chemical Processing author profile](https://www.chemicalprocessing.com/home/contact/55418093/zahra-farrokhi)
+[Google Scholar](https://scholar.google.com/citations?user=9RX25OcAAAAJ&hl=en) · [Chemical Processing author profile](https://www.chemicalprocessing.com/home/contact/55418093/zahra-farrokhi)
 
 ## Professional training
 
