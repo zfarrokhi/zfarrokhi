@@ -91,6 +91,9 @@ The workflow combines AI-assisted reading of RFQ documents and images with deter
 
 | Year | Publication or event | Work |
 | :-- | :-- | :-- |
+| Scheduled for July 2027 | LNG Industry · planned issue | *Before the Algorithm: Engineering AI-Ready Equipment for LNG* |
+| Planned for May 2027 | Hydrocarbon Processing · editorial schedule | *Ball-Valve Isolation for Critical Refinery and Petrochemical Services* |
+| Planned for April 2027 | LNG Industry · editorial review | *Engineering Cryogenic Ball Valves Beyond Temperature Ratings: Sealing, Thermal Cycling and Reliable Isolation* |
 | Scheduled for February 2027 | Hydrocarbon Engineering · print proof | *From seat integrity to fugitive emission control* |
 | Scheduled for January 2027 | Chemical Processing · online | *9 Ways to Keep Valves Working in Slurry and Crystallizing Service* |
 | Accepted · date not announced | Offshore Magazine · online | *Pigging Aging Offshore Pipelines* |
