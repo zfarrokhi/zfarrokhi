@@ -91,6 +91,9 @@ The workflow combines AI-assisted reading of RFQ documents and images with deter
 
 | Year | Publication or event | Work |
 | :-- | :-- | :-- |
+| Scheduled for February 2027 | Hydrocarbon Engineering · print proof | *From seat integrity to fugitive emission control* |
+| Scheduled for January 2027 | Chemical Processing · online | *9 Ways to Keep Valves Working in Slurry and Crystallizing Service* |
+| Accepted · date not announced | Offshore Magazine · online | *Pigging Aging Offshore Pipelines* |
 | 2026 | World Pipelines · December issue | [Reading between the pressure boundaries](https://www.worldpipelines.com/magazine/world-pipelines/december-2026/) |
 | 2026 | Valve World · November print issue | *Bridging Mechanical Design and Industrial AI* |
 | 2026 | World Pipelines · online | [How compact ball-valve architecture changes layout, access, and maintenance](https://www.worldpipelines.com/special-reports/22102026/how-compact-ball-valve-architecture-changes-layout-access-and-maintenance-/) |
