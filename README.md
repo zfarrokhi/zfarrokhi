@@ -29,13 +29,6 @@ At **ODCC**, my refinery work brought together engineering disciplines, the clie
 | **Bid Boland II Gas Refinery** · Sazeh Consultants | Coordinated piping and process deliverables and their interfaces with other disciplines, supported procurement and construction, and taught PDMS to project engineering staff. |
 | **South Pars offshore developments** | Developed piping models, layouts, isometrics, and plant specifications. On Phases 13/14, built PDMS catalogues and specifications and checked the model against vendor documents, datasheets, and jacket and topside interfaces. |
 | **Ramin Power Plant expansion** · Hirbod Niroo | As Deputy Engineering Manager, coordinated the balance-of-plant engineering disciplines, reviewed equipment requisitions and vendor documents, and checked design progress with the project team. |
-
-
-<details>
-<summary>More project experience: terminals, offshore developments, petrochemical packages and infrastructure</summary>
-
-| Project or programme | Scope of work |
-| :-- | :-- |
 | **Abadan pump stations and product terminals** | Project-engineering coordination on the pump-station and terminal scope at ODCC. |
 | **Maleic Anhydride Petrochemical Plant, Bandar-e Mahshahr** | As Deputy Engineering Manager, set up multidisciplinary design reviews and coordinated the management-contractor interface; reviewed mechanical design criteria and static-equipment datasheets. |
 | **Tabriz, Kangan and Alaye Mahestan petrochemical projects** | Coordinated powder and pellet handling package work across vendors, client approvals, technical documentation and purchasing plans. |
@@ -44,8 +37,6 @@ At **ODCC**, my refinery work brought together engineering disciplines, the clie
 | **South Pars Phases 6/7/8, 9/10 and 17/18** | Modelled offshore jackets and topsides and contributed to structural and installation drawings at IOEC. |
 | **Bahregansar, Salman and Reshadat** | Worked on pump-station manifold and offshore pipeline drawing packages. |
 | **Early industrial and infrastructure design** | Mechanical and structural drafting and modelling for industrial equipment, steelwork and infrastructure, including airport and metro project work. |
-
-</details>
 
 ## The manufacturer’s side
 
