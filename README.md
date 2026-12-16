@@ -10,15 +10,6 @@ I’ve also worked on the **equipment manufacturer’s side**, where a project s
 
 ---
 
-## The EPC side
-
-At **ODCC**, my refinery work brought together engineering disciplines, the client, equipment manufacturers, procurement, and construction contractors. On the Abadan upgrade, I coordinated design and 3D model reviews, vendor kickoffs, and document approvals with the client and the SINOPEC consortium interface. On the Tabriz and Shiraz refinery work, I assessed what changes in design, purchasing, and construction meant for the contract, schedule, and cost.
-
-- **Engineering:** Plan multidisciplinary deliverables, resolve discipline interfaces, review specifications and models, and bring decisions to the client.
-- **Procurement:** Support requisitions and bid evaluations, coordinate vendor meetings, review supplier documents, and follow approvals that affect purchasing and delivery.
-- **Construction interface:** Resolve design questions affecting installation, track engineering actions, and assess the consequences of changes against scope, schedule, and cost.
-- **Project controls:** Set milestones and reporting priorities, follow risks and corrective actions, and substantiate variations with technical and contractual records.
-
 ## Selected engineering projects
 
 | Project | My role and contribution |
@@ -37,6 +28,15 @@ At **ODCC**, my refinery work brought together engineering disciplines, the clie
 | **South Pars Phases 6/7/8, 9/10 and 17/18** | Modelled offshore jackets and topsides and contributed to structural and installation drawings at IOEC. |
 | **Bahregansar, Salman and Reshadat** | Worked on pump-station manifold and offshore pipeline drawing packages. |
 | **Early industrial and infrastructure design** | Mechanical and structural drafting and modelling for industrial equipment, steelwork and infrastructure, including airport and metro project work. |
+
+## The EPC side
+
+At **ODCC**, my refinery work brought together engineering disciplines, the client, equipment manufacturers, procurement, and construction contractors. On the Abadan upgrade, I coordinated design and 3D model reviews, vendor kickoffs, and document approvals with the client and the SINOPEC consortium interface. On the Tabriz and Shiraz refinery work, I assessed what changes in design, purchasing, and construction meant for the contract, schedule, and cost.
+
+- **Engineering:** Plan multidisciplinary deliverables, resolve discipline interfaces, review specifications and models, and bring decisions to the client.
+- **Procurement:** Support requisitions and bid evaluations, coordinate vendor meetings, review supplier documents, and follow approvals that affect purchasing and delivery.
+- **Construction interface:** Resolve design questions affecting installation, track engineering actions, and assess the consequences of changes against scope, schedule, and cost.
+- **Project controls:** Set milestones and reporting priorities, follow risks and corrective actions, and substantiate variations with technical and contractual records.
 
 ## The manufacturer’s side
 
