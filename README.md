@@ -44,22 +44,28 @@ At **Batu Valve Türkiye**, my project work has included reviewing ball-valve RF
 
 ## BatuQ
 
-**Industrial AI for valve quotations**
+**An evidence-grounded RFQ-to-quotation prototype for industrial ball valves.** I led the product design: I defined the engineering and pricing requirements, specified how decisions should be recorded, directed AI-assisted implementation, and designed acceptance tests for cases where a plausible answer can still be wrong.
 
-BatuQ is an **AI-assisted prototype** for turning valve requests for quotation into structured specifications and draft quotations that an engineer can review. I defined the engineering requirements and acceptance criteria, directed AI-assisted implementation, and designed test cases for the decisions that matter most.
+### Architecture and workflow
 
-| In the workflow | What I designed it to show |
+**RFQ intake → engineering review → evidence retrieval → pricing → human decision**
+
+The workflow combines AI-assisted reading of RFQ documents and images with deterministic validation and calculation. It produces a **four-sheet review workbook** for the draft quotation, engineering findings, historical evidence, and pricing methods. Each view answers a different question; the sheets are not four separate agents.
+
+- **Orchestration:** The working direction is a native Python workflow with defined stages and review gates. The AI helps interpret documents and investigate ambiguity; domain tools retrieve records, validate inputs, and calculate prices.
+- **Contracts:** Structured decision and workflow contracts carry the request, proposed configuration, evidence and review status. They distinguish an unknown value from a confirmed one, an alternative from a base item, and an internal estimate from an approved offer.
+- **Skills, hooks and agents:** We evaluated reusable playbooks, event-triggered checks and specialist agents as design options. AI coding and independent review were part of development. The portfolio does not claim those assistants run the quotation pipeline, or that a third-party agent orchestrator powers it.
+
+### What we verify
+
+| Check | What it prevents |
 | :-- | :-- |
-| **Read the request** | Extract valve attributes and distinguish information supplied by the customer from fields that are missing or need clarification. |
-| **Check the evidence** | Record the source behind a recovered specification and flag conflicts between documents rather than silently choosing one. |
-| **Draft the price** | Compare records on a like-for-like basis and make the source and calculation behind a draft price traceable. |
-| **Know when to stop** | Leave unresolved items unpriced and route them to engineering review. Keep the draft separate from a customer offer. |
+| **Source and line-item traceability** | Missing or conflicting requirements getting silently filled in, or a quantity being attached to the wrong line after a revision. |
+| **Technical and commercial comparability** | Using the wrong quotation as a price anchor. Configuration, quantity, currency, scope and price basis matter. If a reference covers five lines and the draft covers four, no difference is shown between the full totals. |
+| **Pricing and release controls** | Independent methods are compared rather than blindly averaged. Where evidence supports it, the workflow can show a draft estimate; if it does not, the gap stays visible for engineering review. An estimate is not permission to send an offer. |
+| **Independent evaluation** | Freeze the draft before opening a reference answer, then compare on a like-for-like basis. Synthetic and regression tests exercise the controls; reviewed findings can support future changes without rewriting the original decision. |
 
-**How the prototype is structured:** RFQs and attachments enter a document intake layer. Extraction produces structured line items; engineering rules check required attributes and discrepancies; evidence lookup brings in comparable records; calculation produces a traceable draft; and a review gate separates internal output from anything customer-facing. A reviewer can follow an item from the source document through the check, calculation, and decision.
-
-This is an overview of the workflow, not a release of the internal software. I led the engineering requirements and acceptance tests and directed AI-assisted implementation. The prototype uses structured data and reviewable rules for decision points; the language model helps interpret documents. A testable example is whether two apparent quote totals cover the same lines and quantities before showing a price difference.
-
-For example, if two sources specify different pressure classes for the same line item, the useful result is a visible discrepancy with both references attached and the price left blank. Any public example uses synthetic data; company code, RFQs, and quotation records are not included here.
+**Status:** Internal development prototype, with synthetic tests and assisted case reviews. Autonomous learning, independent field acceptance, and production accuracy are not claimed. The public portfolio shares the design and synthetic examples, not company code, customer documents or pricing records.
 
 ## Technical focus
 
