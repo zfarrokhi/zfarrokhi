@@ -98,19 +98,19 @@ The workflow combines AI-assisted reading of RFQ documents and images with deter
 | Scheduled for January 2027 | Chemical Processing · online | *9 Ways to Keep Valves Working in Slurry and Crystallizing Service* |
 | Accepted · date not announced | Offshore Magazine · online | *Pigging Aging Offshore Pipelines* |
 | 2026 | World Pipelines · December issue | [Reading between the pressure boundaries](https://www.worldpipelines.com/magazine/world-pipelines/december-2026/) |
-| 2026 | Valve World · November print issue | *Bridging Mechanical Design and Industrial AI* |
+| 2026 | Valve World · November print issue | [Bridging Mechanical Design and Industrial AI](https://viewer.joomag.com/valve-world-magazine-november-2026/0005516001792748109/p40) |
 | 2026 | World Pipelines · online | [How compact ball-valve architecture changes layout, access, and maintenance](https://www.worldpipelines.com/special-reports/22102026/how-compact-ball-valve-architecture-changes-layout-access-and-maintenance-/) |
 | 2026 | World Pipelines · January issue | [A compact alternative to traditional pigging systems](https://www.worldpipelines.com/magazine/world-pipelines/january-2026/) |
 | 2025 | Valve World · November print issue | [Engineering the cold: Advances in cryogenic ball valve technology and reliability](https://valve-world.net/engineering-the-cold-advances-in-cryogenic-ball-valve-technology-and-reliability/), with Atilla Güven |
 | 2025 | Valve World · October print issue | [Modernising pigging systems: A new era of maintenance with wafer pig ball valves](https://valve-world.net/modernising-pigging-systems-a-new-era-of-maintenance-with-wafer-pig-ball-valves/), with Atilla Güven |
-| 2025 | Valve World · March print issue | *From Weight to Space: Why Offshore Platforms Need Pig Ball and Wafer Monoblock Ball Valves* |
-| 2025 | Valve World · February print issue | *Advancing Gas Infrastructure: The Critical Role of Ball Valves in RMS and MRS Applications* |
-| 2024 | Valve World · December print issue | *Innovative Approaches in Hydrogen Valve Design: The Role of Additive Manufacturing in Overcoming Material Challenges* |
-| 2024 | Valve World Expo & Conference · Düsseldorf | Presented *Next-gen pipeline maintenance: The move to pig ball valve technology* |
-| 2024 | Valve World · November print issue | *Maximizing Efficiency in LNG and CNG Stations: The Evolution of Ball Valve Technology* |
-| 2024 | Valve World · October print issue | *Wafer Monoblock Valves Advance Industrial Fluid Control* |
-| 2024 | Valve World · June print issue | *Shifting from Traditional Pigging Systems to Pig Ball Valve Technology* |
-| 2019 | 21st International Conference on Desalination and Renewable Energy · France | Presented on Iran’s renewable energy potential before sanctions |
+| 2025 | Valve World · March print issue | *From Weight to Space: Why Offshore Platforms Need Pig Ball and Wafer Monoblock Ball Valves* ([issue contents, article starts on p. 28](https://viewer.joomag.com/valve-world-magazine-march-2025/0853348001740405717/p4)) |
+| 2025 | Valve World · February print issue | [Advancing Gas Infrastructure: The Critical Role of Ball Valves in RMS and MRS Applications](https://viewer.joomag.com/valve-world-magazine-february-2025/0735637001737729010/p28) |
+| 2024 | Valve World · December print issue | *Innovative Approaches in Hydrogen Valve Design: The Role of Additive Manufacturing in Overcoming Material Challenges* ([Batusan publication announcement](https://batusan.com/blog/30163/advancing-hydrogen-valve-technology/)) |
+| 2024 | Valve World Expo & Conference · Düsseldorf | Presented *Next-gen pipeline maintenance: The move to pig ball valve technology* ([official programme, p. 9](https://valve-world-conference.com/wp-content/uploads/sites/20/2025/01/VW_conf_book2024.pdf#page=9)) |
+| 2024 | Valve World · November print issue | [Maximizing Efficiency in LNG and CNG Stations: The Evolution of Ball Valve Technology](https://viewer.joomag.com/valve-world-magazine-november-2024/0039771001729695613/p14) |
+| 2024 | Valve World · October print issue | [Wafer Monoblock Valves Advance Industrial Fluid Control](https://valve-world.net/wafer-monoblock-valves-advance-industrial-fluid-control/) |
+| 2024 | Valve World · June print issue | [Shifting from Traditional Pigging Systems to Pig Ball Valve Technology](https://viewer.joomag.com/valve-world-magazine-june-2024/0709310001717054147/p47) |
+| 2019 | 21st International Conference on Desalination and Renewable Energy · France | Presented [Renewable Energies in Iran before Economic Sanctions](https://doi.org/10.2139/ssrn.3344244) (SSRN) |
 | 2012 | Quantum · academic publication | *Results of Finite Element Analysis of High Speed Forming Processes Using LS-DYNA*, with M. Jafarian |
 | 2011 | Quantum · academic publication | *Micro robots in the internal inspection of pipes*, with M. Jafarian |
 
