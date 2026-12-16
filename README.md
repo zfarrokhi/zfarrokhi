@@ -79,24 +79,13 @@ The workflow combines AI-assisted reading of RFQ documents and images with deter
 
 | Area | Tools and application |
 | :-- | :-- |
-| **Plant design and 3D coordination** | **AVEVA PDMS**: catalogue and specification development (Paragon and Specon), model maintenance, piping layouts, and isometrics. **Navisworks** and **BoCad** for model review and offshore coordination. |
-| **Mechanical calculations and review** | **CAESAR II** and **PIPENET** for piping stress and hydraulic work and review; **PVElite** for static equipment work. |
-| **Engineering computation and prototyping** | **MATLAB** for computational modelling and GUI development; **Python, SQL, Git/GitHub** and LLM-assisted document extraction for prototype workflows. |
-| **Project planning and analysis** | **Microsoft Project** and **Excel** for scheduling, progress tracking, and technical or commercial analysis. |
-
-<details>
-<summary>Additional software, methods and environments</summary>
-
-| Area | Tools and scope |
-| :-- | :-- |
-| **Plant and structural design** | AVEVA PDMS Design, Draft, Isodraft, Admin, Paragon and Specon; Plant Wave; AutoCAD 2D/3D; BoCad; Xsteel/Tekla Structures. |
-| **Equipment, instrumentation and analysis** | Aspen BJAC and HTRI (heat exchanger design training); TANK; Fisher valve sizing; PHA-Pro; IN-Tools. |
-| **Mechanical design and FEA** | SolidWorks, CATIA, ANSYS/Workbench, Abaqus, LS-DYNA, HyperMesh and Moldflow; project or academic use varies by tool. |
-| **Computation and prototyping** | MATLAB M-files and GUI, C, VMD, LAMMPS and introductory PLC work; Python, SQL/PostgreSQL, JSON, REST APIs, Git/GitHub and VS Code in prototyping. |
-| **Project, analysis and communication** | Microsoft Project, advanced Excel, COMFAR, Visio, PowerPoint, Word and Microsoft 365. |
+| **Plant design and 3D coordination** | **AVEVA PDMS**: Design, Draft, Isodraft, Admin, and catalogue/specification development in Paragon and Specon. Model maintenance, piping layouts and isometrics; **Navisworks** and **BoCad** for model review and offshore coordination. Also Plant Wave, AutoCAD 2D/3D and Xsteel/Tekla Structures. |
+| **Piping, equipment and process tools** | **CAESAR II** and **PIPENET** for piping stress and hydraulic work and review; **PVElite** for static equipment. Aspen BJAC and HTRI (heat-exchanger design training), TANK, Fisher valve sizing, PHA-Pro and IN-Tools. |
+| **Mechanical CAD and FEA** | SolidWorks, CATIA, ANSYS/Workbench, Abaqus, LS-DYNA, HyperMesh and Moldflow. Project or academic use varies by tool. |
+| **Engineering computation** | **MATLAB** M-files and GUI development for engineering modelling; C, VMD, LAMMPS and introductory PLC work. |
+| **Industrial AI and software prototyping** | Python, SQL/PostgreSQL, JSON, REST APIs, Git/GitHub, VS Code and LLM-assisted document extraction. |
+| **Project planning and communication** | **Microsoft Project** and **advanced Excel** for scheduling, progress tracking, and technical or commercial analysis. COMFAR, Visio, PowerPoint, Word and Microsoft 365. |
 | **Historical visual tools** | 3ds Max, CorelDRAW and Adobe Photoshop. |
-
-</details>
 
 ## Technical writing and speaking
 
