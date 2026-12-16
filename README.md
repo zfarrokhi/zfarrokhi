@@ -109,7 +109,7 @@ The workflow combines AI-assisted reading of RFQ documents and images with deter
 | 2024 | Valve World Expo & Conference · Düsseldorf | Presented *Next-gen pipeline maintenance: The move to pig ball valve technology* ([official programme, p. 9](https://valve-world-conference.com/wp-content/uploads/sites/20/2025/01/VW_conf_book2024.pdf#page=9)) |
 | 2024 | Valve World · November print issue | [Maximizing Efficiency in LNG and CNG Stations: The Evolution of Ball Valve Technology](https://viewer.joomag.com/valve-world-magazine-november-2024/0039771001729695613/p14) |
 | 2024 | Valve World · October print issue | [Wafer Monoblock Valves Advance Industrial Fluid Control](https://valve-world.net/wafer-monoblock-valves-advance-industrial-fluid-control/) |
-| 2024 | Valve World · June print issue | [Shifting from Traditional Pigging Systems to Pig Ball Valve Technology](https://viewer.joomag.com/valve-world-magazine-june-2024/0709310001717054147/p47) |
+| 2024 | Valve World · June print issue | [Shifting from Traditional Pigging Systems to Pig Ball Valve Technology](https://valve-world.net/traditional-pig-ball-valve/) |
 | 2019 | 21st International Conference on Desalination and Renewable Energy · France | Presented [Renewable Energies in Iran before Economic Sanctions](https://doi.org/10.2139/ssrn.3344244) (SSRN) |
 | 2012 | Quantum · academic publication | *Results of Finite Element Analysis of High Speed Forming Processes Using LS-DYNA*, with M. Jafarian |
 | 2011 | Quantum · academic publication | *Micro robots in the internal inspection of pipes*, with M. Jafarian |
