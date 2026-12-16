@@ -6,7 +6,7 @@ I’m a mechanical engineer with **20 years of experience**, including **10 year
 
 I’ve also worked on the **equipment manufacturer’s side**, where a project specification becomes an RFQ, an engineering decision, a quotation, and a production and delivery commitment. That experience helps me see where a requirement is unclear, what a vendor needs to substantiate, and where a late technical decision will affect procurement or construction. Industrial AI is an extension of that work: I use it to make engineering decisions easier to trace and review.
 
-[LinkedIn](https://www.linkedin.com/in/zahra-farrokhi-24148955/) · [EPC delivery](#the-epc-side) · [Projects](#selected-engineering-projects) · [BatuQ](#batuq) · [Writing](#technical-writing-and-speaking) · [Training](#selected-professional-training)
+[LinkedIn](https://www.linkedin.com/in/zahra-farrokhi-24148955/) · [EPC delivery](#the-epc-side) · [Projects](#selected-engineering-projects) · [BatuQ](#batuq) · [Writing](#technical-writing-and-speaking) · [Training](#professional-training)
 
 ---
 
@@ -116,23 +116,22 @@ The workflow combines AI-assisted reading of RFQ documents and images with deter
 
 [Chemical Processing author profile](https://www.chemicalprocessing.com/home/contact/55418093/zahra-farrokhi)
 
-## Selected professional training
+## Professional training
 
-- **Project delivery:** Project management based on the PMBOK Standard, PRINCE2 Foundation course, and a practical workshop on claims and delay analysis (Aryana Business School / Aryana PM Institute). Risk management and negotiation training (ODCC).
-- **Mechanical and process engineering:** ASME B31.3 process piping, piping stress analysis with CAESAR II, PFD/P&ID design and HAZOP study, pump selection, and pressure-vessel design with PVElite and ASME Section VIII Division 1 (Novin Parsian).
-- **Fabrication and inspection:** WPS/PQR training covering ASME Section IX and AWS D1.1, and painting and coating inspection (Aria Azmoon Sanat).
+| Area | Training provider | Courses and workshops |
+| --- | --- | --- |
+| Project delivery & feasibility | Aryana Business School / Aryana PM Institute | PRINCE2 Foundation (course); Project Management Based on the PMBOK Standard; Project Feasibility Analysis Using Excel and COMFAR; Practical Claims Management and Project Delay Analysis Workshop. |
+| Risk & negotiation | Oil Design & Construction Company (ODCC) | Risk Management; Principles and Techniques of Negotiation. |
+| International trade | Tehran Chamber of Commerce, Business Training Center | Comprehensive International Trade and Commercial Course. |
+| Project planning, process safety & instrumentation | Novin Parsian Higher Education Center | Project Management Principles and Scheduling; Instrument Design; PLC 1; PFD and P&ID Design and HAZOP Study. |
+| Equipment design, hydraulics & HVAC | Novin Parsian Higher Education Center | Process Equipment Design (Datasheets); Hydraulic Calculation and Sizing with PIPENET; HVAC Design; Pump Design, Calculations and Selection; Pressure Vessel Design with PVElite and ASME Section VIII, Division 1; Heat Exchanger Design with Aspen BJAC and HTRI; Storage Tank Design (TANK). |
+| Piping design, construction & engineering software | Novin Parsian Higher Education Center | Piping Construction; Piping Design Workshop; Piping Material Selection; ASME B31.3 Process Piping Design; Piping Design; Fundamental Rules of Piping and Industrial Units; Equipment and Piping 3D Modelling with PDMS; Plant Wave and PDMS Draft; Piping Stress Analysis with CAESAR II; Advanced CAESAR II; XSTEEL (Tekla Structures). |
+| Welding & inspection | Aria Azmoon Sanat | WPS/PQR to ASME Section IX and AWS D1.1; Painting and Coating Inspection. |
+| Engineering modelling & simulation | Jahad Daneshgahi, University of Tehran (IASTJD) | PDMS Software; ANSYS Software. |
+| Offshore structural modelling | PIRECO | BoCad Software. |
+| 3D visualisation | Tehran Institute of Technology | 3ds Max Software. |
 
-<details>
-<summary>Additional specialist courses by area</summary>
-
-- **Project and commercial:** Project scheduling and controls; feasibility analysis with Excel and COMFAR; international trade; negotiation; claims and delay analysis.
-- **Plant design and process safety:** Equipment and piping 3D modelling with PDMS; piping design and construction; piping material selection; advanced CAESAR II; PIPENET hydraulics; equipment datasheets; HVAC; instrumentation and introductory PLC.
-- **Equipment and fabrication:** Pressure-vessel and storage-tank design; Aspen BJAC and HTRI; pump calculations and selection; welding procedure qualification and coating inspection.
-- **Engineering tools:** PDMS and ANSYS training through University of Tehran continuing education; BoCad through PIRECO; Tekla Structures training.
-
-These are course completions; they are not claims of PMP or PRINCE2 certification.
-
-</details>
+PRINCE2 Foundation is listed as coursework, not as a certification. PMP is not listed as a credential.
 
 ## Education & knowledge transfer
 
