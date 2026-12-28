@@ -1,12 +1,12 @@
 # Zahra Farrokhi, M.Sc.
 
-**Engineering & Project Management · Major Oil & Gas EPC Projects · Mechanical Engineering**
+**Engineering & Project Management · Oil & Gas / EPC · Industrial AI & Digital Transformation · Technical Product Development**
 
 I’m a mechanical engineer with **20 years of experience**, including **10 years in engineering and project management teams**. My background is in the delivery of major refinery, gas-processing, petrochemical, offshore oil and gas, and power projects. I’ve served as a Project Engineering Superintendent, Senior Project Engineer, Project Change Manager, and Project Manager. My work has covered multidisciplinary engineering, client approvals, vendor packages, procurement interfaces, and construction support.
 
-I’ve also worked on the **equipment manufacturer’s side**, where a project specification becomes an RFQ, an engineering decision, a quotation, and a production and delivery commitment. That experience helps me see where a requirement is unclear, what a vendor needs to substantiate, and where a late technical decision will affect procurement or construction. Industrial AI is an extension of that work: I use it to make engineering decisions easier to trace and review.
+I’ve also worked on the **equipment manufacturer’s side**, where a project specification becomes an RFQ, an engineering decision, a quotation, and a production and delivery commitment. That experience helps me see where a requirement is unclear, what a vendor needs to substantiate, and where a late technical decision will affect procurement or construction. Industrial AI is an extension of that work. My recent responsibilities include technical product ownership, requirements engineering, AI-assisted workflow development, and bringing engineering and quotation tools into controlled daily use. I focus on how engineering decisions are made, checked, documented, and approved, rather than treating automation as a substitute for engineering judgment.
 
-[LinkedIn](https://www.linkedin.com/in/zahra-farrokhi-24148955/) · [EPC delivery](#the-epc-side) · [Projects](#selected-engineering-projects) · [BatuQ](#batuq) · [Writing](#technical-writing-and-speaking) · [Training](#professional-training)
+[LinkedIn](https://www.linkedin.com/in/zahra-farrokhi-24148955/) · [EPC delivery](#the-epc-side) · [Projects](#selected-engineering-projects) · [BatuQ](#batuq) · [Portfolio examples](#portfolio-examples) · [Writing](#technical-writing-and-speaking) · [Training](#professional-training)
 
 ---
 
@@ -40,11 +40,11 @@ At **ODCC**, my refinery work brought together engineering disciplines, the clie
 
 ## The manufacturer’s side
 
-At **Batu Valve Türkiye**, my project work has included reviewing ball-valve RFQs, specifications and datasheets; coordinating clarifications for quotations; and working with customers, engineering, manufacturing, procurement, and suppliers. That perspective matters on EPC projects: the wording of a requirement affects which options can be offered and what evidence the project will receive. My role has been to connect customer requirements with design, manufacturing and supplier capabilities, clarify deviations, and track the technical and commercial actions that affect delivery.
+At **Batu Valve Türkiye**, my project work has included reviewing ball-valve RFQs, specifications and datasheets; coordinating clarifications for quotations; and working with customers, engineering, manufacturing, procurement, and suppliers. That perspective matters on EPC projects: the wording of a requirement affects which options can be offered and what evidence the project will receive. My role connects customer requirements with design, manufacturing and supplier capabilities, clarifies deviations, and tracks technical and commercial actions that affect delivery. More recently, I have also defined and reviewed the workflow from RFQ interpretation and specification checks through quotation preparation and CRM reconciliation. I translate engineering and commercial discrepancies into requirements, acceptance criteria and repeatable tests, prioritise corrective actions, and coordinate AI-assisted development with the needs of daily operations.
 
 ## BatuQ
 
-**An evidence-grounded RFQ-to-quotation prototype for industrial ball valves.** I led the product design: I defined the engineering and pricing requirements, specified how decisions should be recorded, directed AI-assisted implementation, and designed acceptance tests for cases where a plausible answer can still be wrong.
+**An evidence-grounded engineering and quotation workflow for industrial ball valves.** I led its product design and transition from internal development toward controlled daily use. My responsibilities include defining engineering and commercial requirements, designing review and acceptance criteria, directing AI-assisted implementation, prioritising defects, and evaluating the resulting workflow against real engineering needs.
 
 ### Architecture and workflow
 
@@ -65,7 +65,20 @@ The workflow combines AI-assisted reading of RFQ documents and images with deter
 | **Pricing and release controls** | Independent methods are compared rather than blindly averaged. Where evidence supports it, the workflow can show a draft estimate; if it does not, the gap stays visible for engineering review. An estimate is not permission to send an offer. |
 | **Independent evaluation** | Freeze the draft before opening a reference answer, then compare on a like-for-like basis. Synthetic and regression tests exercise the controls; reviewed findings can support future changes without rewriting the original decision. |
 
-**Status:** Internal development prototype, with synthetic tests and assisted case reviews. Autonomous learning, independent field acceptance, and production accuracy are not claimed. The public portfolio shares the design and synthetic examples, not company code, customer documents or pricing records.
+**Status (December 2026):** In controlled daily internal use for preparing draft quotations, with engineering and commercial review. The previous workflow remains a temporary comparison reference. Validation and error correction are ongoing; independent production accuracy, time or cost savings, autonomous approval, and autonomous learning are not claimed. This public portfolio describes my role and general methods using illustrative examples. Company source code, customer documents, quotation records and internal pricing data are not shared.
+
+## Portfolio examples
+
+These simplified scenarios illustrate the type of engineering and commercial reasoning I work on. They are synthetic, not customer cases or demonstrations of independently certified product performance.
+
+| Example | Decision and review |
+| :-- | :-- |
+| **Specification completeness** | A missing end connection is resolved only from a relevant project document; conflicting requirements remain on hold for engineering review. |
+| **Comparable commercial evidence** | A historical quotation is considered only when its product configuration, scope, currency, and commercial basis are relevant. Ineligible evidence is excluded. |
+| **Quotation quality and regression** | Preserve the initial draft, compare equivalent line items against an independent reference, classify differences, and turn recurring defects into acceptance tests. |
+| **Operational handover** | Keep draft preparation, exception handling, human review and release authority distinct; check line identity and commercial records during reconciliation. |
+
+Related published work: [Bridging Mechanical Design and Industrial AI](https://viewer.joomag.com/valve-world-magazine-november-2026/0005516001792748109/p40). The selected articles below show the broader engineering and research context.
 
 ## Technical focus
 
@@ -73,7 +86,7 @@ The workflow combines AI-assisted reading of RFQ documents and images with deter
 
 **Mechanical, piping & equipment.** Industrial ball valves and isolation applications; static equipment including vessels, exchangers and tanks; piping specifications, materials, supports and isometrics; layout and maintenance access; pump and packaged-equipment evaluation; offshore jackets, topsides and pipeline interfaces.
 
-**Industrial AI & engineering data.** Requirements and rules that can be tested; document-to-field traceability; source comparison and conflict handling; quotation comparability; audit trails; synthetic benchmarks; human review and clear boundaries on what can be released.
+**Industrial AI & engineering data.** Technical product ownership; business-process automation; requirements and rules that can be tested; document-to-field traceability; source comparison and conflict handling; quotation comparability; audit trails; quantitative evaluation, regression testing and defect prioritisation; controlled adoption and human review.
 
 ## Engineering software
 
